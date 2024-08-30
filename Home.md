@@ -1,6 +1,6 @@
 # Microsoft Flight Simulator 2020 Controller Profiles Utility
 
-This utility was born out of frustration that Asobo have given users no easy way to
+This utility was created to give Flight Simulator 2020 users an easy way to
 export and compare what bindings have been set up in different controller profiles.
 
 You can use it to select multiple controller profiles (e.g. Mouse, Flight Stick, 
