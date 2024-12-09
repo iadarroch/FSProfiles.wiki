@@ -1,6 +1,8 @@
 # Roadmap
 Things I hope to add in the future...
-* **Version 1.2**
+* **Version 1.3**
+	* Update to reflect 2024 controller profile binding order.
+* **Version 1.4**
 	* A prettier UI.
 * **Version 2.0**<br />
   (not sure how to do these securely/safely in our modern virus and hacker saturated world - I welcome suggestions)
